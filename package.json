@@ -14,5 +14,12 @@
     "typescript": "^5.9.2",
     "vue": "^3.5.18",
     "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@csstools/postcss-global-data": "github:byronogis/postcss-plugins#main&path:/plugins/postcss-global-data",
+    "@unocss/nuxt": "^66.4.2",
+    "@unocss/reset": "^66.4.2",
+    "postcss-preset-env": "^10.2.4",
+    "unocss": "^66.4.2"
   }
 }

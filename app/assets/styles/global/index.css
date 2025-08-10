@@ -1,0 +1,7 @@
+/*
+ * preflights: unocss
+ * rest: @unocss/reset/tailwind.css
+ * base: ./app/assets/styles/base.css
+ * default: unocss
+ */
+@layer preflights, reset, base, default;
